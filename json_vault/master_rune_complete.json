@@ -1,0 +1,240 @@
+{
+  "domains": {
+    "elemental": [
+      { "label": "Earth - Stability", "value": 1 },
+      { "label": "Air - Movement", "value": 2 },
+      { "label": "Fire - Will", "value": 4 },
+      { "label": "Water - Adaption", "value": 8 },
+      { "label": "Light - Revelation", "value": 16 },
+      { "label": "Dark - Concealment", "value": 32 }
+    ],
+
+    "human": [
+      { "label": "Mind - Thought", "value": 64 },
+      { "label": "Body - Action", "value": 128 },
+      { "label": "Spirit - Connection", "value": 256 },
+      { "label": "Will - Drive", "value": 512 },
+      { "label": "Emotion - Feeling", "value": 1024 },
+      { "label": "Memory - Experience", "value": 2048 }
+    ],
+
+    "mechanical": [
+      { "label": "Logic - Reasoning", "value": 4096 },
+      { "label": "Time - Continuity", "value": 8192 },
+      { "label": "Space - Context", "value": 16384 },
+      { "label": "Energy - Power", "value": 32768 },
+      { "label": "Matter - Substance", "value": 65536 },
+      { "label": "Form - Structure", "value": 131072 }
+    ],
+
+    "meta": [
+      { "label": "Origin - Beginning", "value": 262144 },
+      { "label": "Flux - Change", "value": 524288 },
+      { "label": "Order - Harmony", "value": 1048576 },
+      { "label": "Chaos - Disruption", "value": 2097152 },
+      { "label": "Fate - Consequence", "value": 4194304 },
+      { "label": "Echo - Resonance", "value": 8388608 }
+    ]
+  },
+
+  "runes": [
+    {
+      "person": "Kyle",
+      "id": "Rune1",
+      "elemental": "Fire - Will",
+      "human": "Memory - Experience",
+      "mechanical": "Logic - Reasoning",
+      "meta": "Fate - Consequence",
+      "signature": 4200452
+    },
+    {
+      "person": "Kyle2",
+      "id": "Rune2",
+      "elemental": "Fire - Will",
+      "human": "Mind - Thought",
+      "mechanical": "Form - Structure",
+      "meta": "Chaos - Disruption",
+      "signature": 2222892
+    },
+    {
+      "person": "Nicola",
+      "id": "Rune3",
+      "elemental": "Earth - Stability",
+      "human": "Emotion - Feeling",
+      "mechanical": "Time - Continuity",
+      "meta": "Order - Harmony",
+      "signature": 1057793
+    },
+    {
+      "person": "Nicola2",
+      "id": "Rune4",
+      "elemental": "Water - Adaption",
+      "human": "Mind - Thought",
+      "mechanical": "Form - Structure",
+      "meta": "Order - Harmony",
+      "signature": 1179720
+    },
+    {
+      "person": "Stephanie",
+      "id": "Rune5",
+      "elemental": "Earth - Stability",
+      "human": "Emotion - Feeling",
+      "mechanical": "Logic - Reasoning",
+      "meta": "Order - Harmony",
+      "signature": 1053697
+    },
+    {
+      "person": "Stephanie2",
+      "id": "Rune6",
+      "elemental": "Water - Adaption",
+      "human": "Will - Drive",
+      "mechanical": "Energy - Power",
+      "meta": "Echo - Resonance",
+      "signature": 8421896
+    },
+    {
+      "person": "Edward",
+      "id": "Rune7",
+      "elemental": "Earth - Stability",
+      "human": "Emotion - Feeling",
+      "mechanical": "Form - Structure",
+      "meta": "Origin - Beginning",
+      "signature": 394241
+    },
+    {
+      "person": "Edward2",
+      "id": "Rune8",
+      "elemental": "Earth - Stability",
+      "human": "Spirit - Connection",
+      "mechanical": "Time - Continuity",
+      "meta": "Order - Harmony",
+      "signature": 1057025
+    },
+    {
+      "person": "Ryan",
+      "id": "Rune9",
+      "elemental": "Fire - Will",
+      "human": "Will - Drive",
+      "mechanical": "Energy - Power",
+      "meta": "Echo - Resonance",
+      "signature": 8421896
+    },
+    {
+      "person": "Ryan2",
+      "id": "Rune10",
+      "elemental": "Earth - Stability",
+      "human": "Mind - Thought",
+      "mechanical": "Energy - Power",
+      "meta": "Order - Harmony",
+      "signature": 1081409
+    },
+    {
+      "person": "Callie",
+      "id": "Rune11",
+      "elemental": "Light - Revelation",
+      "human": "Memory - Experience",
+      "mechanical": "Energy - Power",
+      "meta": "Flux - Change",
+      "signature": 559120
+    },
+    {
+      "person": "Callie2",
+      "id": "Rune12",
+      "elemental": "Light - Revelation",
+      "human": "Spirit - Connection",
+      "mechanical": "Time - Continuity",
+      "meta": "Echo - Resonance",
+      "signature": 8397072
+    },
+    {
+      "person": "Emma",
+      "id": "Rune13",
+      "elemental": "Water - Adaption",
+      "human": "Body - Action",
+      "mechanical": "Form - Structure",
+      "meta": "Fate - Consequence",
+      "signature": 4325512
+    },
+    {
+      "person": "Emma2",
+      "id": "Rune14",
+      "elemental": "Fire - Will",
+      "human": "Will - Drive",
+      "mechanical": "Form - Structure",
+      "meta": "Origin - Beginning",
+      "signature": 393732
+    },
+    {
+      "person": "John",
+      "id": "Rune15",
+      "elemental": "Water - Adaption",
+      "human": "Emotion - Feeling",
+      "mechanical": "Time - Continuity",
+      "meta": "Order - Harmony",
+      "signature": 1057820
+    },
+    {
+      "person": "John2",
+      "id": "Rune16",
+      "elemental": "Earth - Stability",
+      "human": "Emotion - Feeling",
+      "mechanical": "Time - Continuity",
+      "meta": "Order - Harmony",
+      "signature": 1057820
+    },
+    {
+      "person": "Ethan",
+      "id": "Rune17",
+      "elemental": "Earth - Stability",
+      "human": "Spirit - Connection",
+      "mechanical": "Form - Structure",
+      "meta": "Order - Harmony",
+      "signature": 1179905
+    },
+    {
+      "person": "Ethan2",
+      "id": "Rune18",
+      "elemental": "Water - Adaption",
+      "human": "Emotion - Feeling",
+      "mechanical": "Space - Context",
+      "meta": "Chaos - Disruption",
+      "signature": 2114568
+    },
+    {
+      "person": "Brody",
+      "id": "Rune19",
+      "elemental": "Air - Movement",
+      "human": "Will - Drive",
+      "mechanical": "Form - Structure",
+      "meta": "Flux - Change",
+      "signature": 655874
+    },
+    {
+      "person": "Brody2",
+      "id": "Rune20",
+      "elemental": "Light - Revelation",
+      "human": "Mind - Thought",
+      "mechanical": "Energy - Power",
+      "meta": "Chaos - Disruption",
+      "signature": 2130040
+    },
+    {
+      "person": "Ivy-Mae",
+      "id": "Rune21",
+      "elemental": "Fire - Will",
+      "human": "Spirit - Connection",
+      "mechanical": "Matter - Substance",
+      "meta": "Chaos - Disruption",
+      "signature": 2162940
+    },
+    {
+      "person": "Ivy-Mae2",
+      "id": "Rune22",
+      "elemental": "Water - Adaption",
+      "human": "Will - Drive",
+      "mechanical": "Time - Continuity",
+      "meta": "Flux - Change",
+      "signature": 533000
+    }
+  ]
+}
